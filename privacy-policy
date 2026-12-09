@@ -1,137 +1,105 @@
-Privacy Policy - Housy Inspect
-Effective Date: January 26, 2026
+Privacy Policy – Housy Inspect
 
-Last Updated: January 26, 2026
+Effective Date: December 9, 2026
+Last Updated: December 9, 2026
 
 About Housy Inspect
-Housy Inspect is a professional home inspection management platform that connects service providers (inspectors, inspection companies) with customers requiring home inspection services. Our platform enables inspection businesses and independent professionals to manage their operations efficiently.
+Housy Inspect is a work app for home inspection engineers and service providers who partner with Pro Housypoint Tech Solutions Pvt Ltd ("Housy Point", "we"). Engineers use it to log in, mark attendance, receive assigned inspection bookings, carry out on-site inspections and create inspection reports and invoices for customers.
 
 Who Can Use This App
-Service Providers: Professional home inspection companies, independent inspectors, and certified professionals who partner with our platform
-Account Access: Accounts are created after verification of professional credentials and business registration
-Multi-Tenant Platform: Multiple businesses and service providers use our platform to serve their customers
-Information We Collect
-1. Account Information
-Business name and registration details
-Professional certifications and licenses
-Contact information (name, email, phone number)
-Login credentials
-2. Location Data
-When In Use Only: Location is collected only when the app is actively open
-Used for attendance tracking during work sessions
-Used for navigation to inspection sites
-Background Location: We do NOT collect location when the app is closed or in background
-3. Inspection Data
-Property inspection photos, videos, and voice notes
-Inspection reports and documentation
-Customer property information (address, inspection details)
-Work assignment and scheduling data
-4. Device Information
-Device type and operating system
-App version and performance data
-Crash reports for technical support
-How We Use Your Information
-For Service Providers:
-Account verification and onboarding
-Work assignment and task management
-Attendance tracking during active work sessions
-Performance monitoring and quality assurance
-Payment processing and invoicing
-Technical support and app improvements
-For Customers:
-Inspection scheduling and coordination
-Report generation and delivery
-Quality assurance and customer service
-Data Sharing and Disclosure
-We respect your privacy and limit data sharing to:
+Housy Inspect is not open to the public. Accounts are created by Housy Point or your organization after verification. The app is intended for professionals aged 18 and over.
 
-We Share With:
-Customers: Inspection reports and service-related information
-Your Organization: If you work for an inspection company, your employer may access work-related data
-Service Providers: Third-party services for app functionality (cloud hosting, analytics)
-Legal Compliance: When required by law or to protect rights and safety
-We Do NOT:
-Sell your personal information to third parties
-Share data for marketing purposes without consent
-Use your data beyond stated purposes
-Location Services
-When In Use Permission:
-Our app requests "When In Use" location permission for:
+1. Information We Collect
 
-Attendance check-in/check-out during work sessions
-Navigation to inspection sites
-Service delivery verification
-Important:
-Location tracking stops when you close the app
-Location is not collected in background or when app is minimized
-You can disable location in device settings (may limit app functionality)
-Data Security
-We implement industry-standard security measures:
+1.1 Account Information
+- Name, email address, phone number (including WhatsApp number used for login verification)
+- Login credentials
+- Business and professional details provided during onboarding
 
-Encryption: All data is encrypted in transit and at rest
-Secure Servers: Data stored on secure cloud infrastructure
-Access Controls: Restricted access to authorized personnel only
-Regular Audits: Security assessments and updates
-Data Retention
-Active Accounts: Data retained while your account is active
-Inactive Accounts: Data may be retained for legal/compliance requirements
-Deletion Requests: You can request account deletion (subject to legal obligations)
-Inspection Records: Retained as per regulatory requirements and business needs
-Your Rights
-You have the right to:
+1.2 Location Data
+Location is a core part of the app. We collect precise and approximate location:
 
-Access: Request a copy of your personal data
-Correction: Update or correct inaccurate information
-Deletion: Request deletion of your data (subject to legal requirements)
-Portability: Receive your data in a portable format
-Withdraw Consent: Opt-out of non-essential data processing
-Account Access and Termination
-Partner Onboarding: Contact our business team for verification and account creation
-Account Deactivation: Accounts are deactivated when partnership ends or upon request
-Data After Termination: Certain data retained for legal compliance
-Third-Party Services
-We may use third-party services for:
+a) While the app is in use
+- At login, to show your admin where the login request came from
+- At check-in / check-out, to record attendance
+- During inspections, to verify site visits and show routes to inspection sites
 
-Cloud storage and hosting
-Analytics and performance monitoring
-Payment processing
-Communication services (email, SMS, push notifications)
-These providers are contractually bound to protect your data.
+b) In the background (when the app is closed or not in use)
+If you grant "Allow all the time" (Android) or "Always" (iOS) permission, the app collects your location in the background:
+- During your company's work hours (by default 8 AM – 6 PM, set by your organization), and
+- From check-in until check-out.
+This is used for attendance and field-visit tracking so that managers can verify on-site inspections and assign nearby work. On Android a persistent notification is shown whenever location is being shared; on iOS the system location indicator is shown.
 
-Children's Privacy
-Our services are not intended for children under 18. We do not knowingly collect data from children. This is a professional business application.
+Before requesting location permission, the app shows an in-app notice explaining this. You can change or withdraw location permission at any time in your phone's Settings. Some features (check-in, inspections) require location and will not be available without it.
 
-Changes to Privacy Policy
-We may update this policy periodically. Changes will be:
+1.3 Login Verification Data
+To protect accounts, each engineer login is verified with a one-time password (OTP) sent on WhatsApp and approved by an admin. With each login request we collect:
+- Device model, device name, operating system version and app version
+- A random app installation ID (used to recognise the same phone and to keep one active session per engineer)
+- Network type (Wi-Fi / mobile) and the Wi-Fi network name (SSID), where available
+- Login location and IP address
+This information is shown to your organization's admins to approve or reject the login.
 
-Posted in the app and on our website
-Notified via email for significant changes
-Effective date updated at the top
-Compliance
-This privacy policy complies with:
+1.4 Inspection Data
+- Property inspection photos, videos and voice notes
+- Inspection reports, checklists and documentation
+- Customer property information (address, inspection details)
+- Work assignments, bookings and scheduling data
+- Invoices and payment records
 
-Information Technology Act, 2000 (India)
-Apple App Store Guidelines
-Google Play Store Policies
-General Data Protection Regulation (GDPR) where applicable
-Contact Us
-For privacy questions, data requests, or support:
+1.5 Device and Technical Information
+- Device type, operating system and app version
+- Push notification token
+- Crash and performance data for technical support
 
+2. How We Use Your Information
+- Account creation, login and login verification
+- Attendance tracking (check-in / check-out) and work-hours location tracking
+- Field-visit verification and assigning nearby inspections
+- Work assignment, scheduling and task management
+- Generating and delivering inspection reports and invoices
+- Performance monitoring and quality assurance
+- Technical support, security and app improvements
+
+We do NOT use your location or any other data for advertising, and we do NOT sell your personal information.
+
+3. Data Sharing and Disclosure
+We share data only with:
+- Your organization / Housy Point admins: attendance, location history, login requests (device, location, Wi-Fi name) and work data
+- Customers: inspection reports and service-related information
+- Service providers: cloud hosting, push notifications (Firebase), maps (Google Maps), WhatsApp messaging for OTP delivery and crash/analytics services, all bound to protect your data
+- Legal compliance: when required by law or to protect rights and safety
+
+4. Offline Data
+Inspections created in Offline Mode are stored on your phone until they are uploaded. They are uploaded only to the account of the engineer who created them.
+
+5. Data Security
+- Data is encrypted in transit
+- Login tokens are stored in the phone's secure storage
+- Access to data is restricted to authorised personnel
+- Only one active login per engineer; older sessions are signed out automatically
+
+6. Data Retention
+- Account and work data are kept while your account is active
+- Location and attendance records are kept as needed for attendance, payroll and legal requirements
+- Inspection records are kept as required by regulation and business needs
+- After an account is closed, data is deleted or anonymised unless the law requires us to keep it
+
+7. Your Rights
+You may request access to, correction of, or deletion of your personal data, and withdraw consent for optional processing (such as background location) at any time. To request account or data deletion, email support@housypoint.com from your registered email address. Some data may be retained where required by law.
+
+8. Children's Privacy
+Housy Inspect is a professional work app and is not intended for anyone under 18. We do not knowingly collect data from children.
+
+9. Changes to This Policy
+We may update this policy from time to time. Changes are posted on this page with a new "Last Updated" date, and significant changes are notified in the app or by email.
+
+10. Compliance
+This policy is intended to comply with the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023 (India), Google Play and Apple App Store policies, and the GDPR where applicable.
+
+11. Contact Us
 Pro Housypoint Tech Solutions Pvt Ltd
-
 Email: support@housypoint.com
 Business Inquiries: mayankberry@housypoint.com
 Phone: +91 9592111551
-Address: UGF 01, ABW Tower, Iffco Chowk Gurugram, India
-For partnership inquiries or account access, please contact our business team.
-
-Agreement
-By using Housy Inspect, you agree to this Privacy Policy. If you do not agree, please discontinue use and contact us for account deletion.
-
-Pro Housypoint Tech Solutions Pvt Ltd
-
-App Version: 1.0.0
-
-Policy Version: 1.0
-
-Effective: January 26, 2026
+Address: UGF 01, ABW Tower, Iffco Chowk, Gurugram, India
